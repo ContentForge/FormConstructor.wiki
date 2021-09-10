@@ -49,7 +49,7 @@ form.setNoneHandler(player -> {
 ```
 
 
-## Examples:
+## Examples
 
 ```java
 SimpleForm form = new SimpleForm("Sample title");
