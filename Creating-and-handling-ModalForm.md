@@ -6,7 +6,8 @@ Modal form has 4 elements:
 - Positive button
 - Negative button
 
-Example:
+### Example
+
 ```java
 new ModalForm("Test modal form", "This is a text.")
     .setPositiveButton("Positive button")
